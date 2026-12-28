@@ -1,0 +1,16 @@
+{
+  "name": "playwright_mcp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "csv-parse": "^7.0.3",
+    "typescript": "^7.0.2"
+  }
+}
